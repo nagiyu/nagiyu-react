@@ -10,7 +10,7 @@
 |---|---|---|
 | `@nagiyu/react` | API リクエストの hook とクライアント (`useAPIRequest`・`ApiClient`)、Push 購読の hook (`usePushSubscription`)、Service Worker の登録 (`ServiceWorkerRegistration`)、Enter での送信 (`useEnterSubmit`) | `@nagiyu/common`、`@nagiyu/browser`、peer に `react` (19 以上) |
 
-ESM (`import`) と CommonJS (`require`) の両方を同梱している。ESM 版は、拡張子の無い import と `.jsx` を含むので、Next.js などのバンドラを通して読む。
+ESM (`import`) と CommonJS (`require`) の両方で読める。
 
 各機能の振る舞いは [`docs/`](./docs/) にある。
 
