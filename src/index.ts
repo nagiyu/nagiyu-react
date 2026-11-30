@@ -7,19 +7,19 @@
  */
 
 // Export React hooks
-export { useAPIRequest, usePushSubscription, useEnterSubmit } from './hooks';
+export { useAPIRequest, usePushSubscription, useEnterSubmit } from './hooks/index.js';
 export type {
   UseAPIRequestOptions,
   UseAPIRequestReturn,
   UsePushSubscriptionOptions,
   UsePushSubscriptionReturn,
   UseEnterSubmitOptions,
-} from './hooks';
+} from './hooks/index.js';
 
 // Export React components
-export { ServiceWorkerRegistration } from './components';
-export type { ServiceWorkerRegistrationProps } from './components';
+export { ServiceWorkerRegistration } from './components/index.js';
+export type { ServiceWorkerRegistrationProps } from './components/index.js';
 
 // Export API Client
-export { ApiClient, APIError } from './api-client';
-export type { APIRequestOptions, RetryConfig, ErrorInfo } from './api-client';
+export { ApiClient, APIError } from './api-client.js';
+export type { APIRequestOptions, RetryConfig, ErrorInfo } from './api-client.js';
